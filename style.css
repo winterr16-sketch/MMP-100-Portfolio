@@ -1,0 +1,53 @@
+body
+{color: #6b6868;
+        background-color: #e7f6f6;
+    /*background-image: linear-
+     * gradient(#aaaaaa, #ffffff);*/
+    /*background-image: url("pexels-andre-cogez-121966027-31186138.jpg");*/
+     background-image: url("image/pexels-andre-cogez-121966027-31186138.jpg");
+    /*background-size: contain;*/
+    background-size: auto;
+}   
+body#animation {
+    background-color: aquamarine
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: darkgrey
+}
+
+
+#images{
+    background-color: darkseagreen;
+    }
+/*LINK COLORS*/
+a{
+    color: rgb(56, 117, 136);
+    text-decoration: none
+}
+a:hover{
+    color: paleturquoise;
+}
+a:visited{
+    color: rgb(255, 255, 255);
+}
+/*change fonts in body section*/
+
+   img, video{
+	max-width: 100%;
+	height: auto;
+}
+
+nav ul{
+    list-style: none; /*removes bullet points*/
+    padding:0; /*removes padding*/
+    margin:0; /*removes margin*/
+}
+nav li{
+    display:inline-block;
+    margin-right: 20px;
+    margin-bottom: 20px
+    }
