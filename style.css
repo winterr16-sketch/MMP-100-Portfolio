@@ -1,13 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Amarante&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
 body
-{color: #6b6868;
-        background-color: #e7f6f6;
+{
+    color: #6a2772;
+        background-color: #b1bbcb;
     /*background-image: linear-
      * gradient(#aaaaaa, #ffffff);*/
     /*background-image: url("pexels-andre-cogez-121966027-31186138.jpg");*/
-     background-image: url("image/pexels-andre-cogez-121966027-31186138.jpg");
+     /*background-image: url("image/pexels-andre-cogez-121966027-31186138.jpg");
     /*background-size: contain;*/
     background-size: auto;
+    font-family: "Amarante", serif;
 }   
+
+h1, h2, h3, h4, h5, h6{
+ font-family: "Playfair", serif;
+}
+img, video{
+	max-width: 100%;
+	height: auto;
+}
 body#animation {
     background-color: aquamarine
 }
@@ -34,12 +45,7 @@ a:hover{
 a:visited{
     color: rgb(255, 255, 255);
 }
-/*change fonts in body section*/
 
-   img, video{
-	max-width: 100%;
-	height: auto;
-}
 
 nav ul{
     list-style: none; /*removes bullet points*/
